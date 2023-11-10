@@ -1,3 +1,8 @@
 # Page 2
 
-[[Home|Home#subsection]]
+
+|   |   |
+|---|---|
+| [[Home\|Home#subsection]]  |   |
+
+
